@@ -8,4 +8,5 @@
 
 Documents <document>
 API <api>
+Workshops <workshops/index>
 ```
