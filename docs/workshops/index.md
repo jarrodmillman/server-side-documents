@@ -36,11 +36,11 @@ Real-time collaboration and AI integration depend on them, so both will be part 
 Each workshop will be held in one place, and the location will change from one workshop to the next.
 The dates and locations below are what we are aiming for, not commitments.
 
-| Workshop                            | Target dates                         | Focus                                                                  | Candidate locations                         |
-| ----------------------------------- | ------------------------------------ | ---------------------------------------------------------------------- | ------------------------------------------- |
-| 1. Implementation and integration   | March 2027    | Agree on the execution contract and build shared test scenarios        | Paris                                       |
-| 2. Reliability and interoperability | June 2027          | Test reconnection, recovery, synchronization, and frontend integration | San Francisco Bay Area                      |
-| 3. Hardening and adoption           | October 2027 | Close integration gaps and assess readiness against agreed criteria    | Open; for example, New York or Seattle      |
+| Workshop                            | Target dates | Focus                                                                  | Candidate locations                    |
+| ----------------------------------- | ------------ | ---------------------------------------------------------------------- | -------------------------------------- |
+| 1. Implementation and integration   | March 2027   | Agree on the execution contract and build shared test scenarios        | Paris                                  |
+| 2. Reliability and interoperability | June 2027    | Test reconnection, recovery, synchronization, and frontend integration | San Francisco Bay Area                 |
+| 3. Hardening and adoption           | October 2027 | Close integration gaps and assess readiness against agreed criteria    | Open; for example, New York or Seattle |
 
 The [weekly developer sync](https://hackmd.io/@jarrodmillman/ssd-meetings) will confirm each workshop's scope based on project readiness and who can attend.
 Later workshops may change depending on what the earlier ones accomplish,
